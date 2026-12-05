@@ -114,15 +114,15 @@ __metadata:
   linkType: hard
 
 "@next/react-refresh-utils@npm:^13.4.1":
-  version: 13.4.7
-  resolution: "@next/react-refresh-utils@npm:13.4.7"
+  version: 13.5.11
+  resolution: "@next/react-refresh-utils@npm:13.5.11"
   peerDependencies:
     react-refresh: 0.12.0
     webpack: ^4 || ^5
   peerDependenciesMeta:
     webpack:
       optional: true
-  checksum: 95097fbacc155e9f349da339fa6a0ab8219d8acd31f676df3b665c9ceaa1278d9037e4b24db025913ff40906e912710f8f61654278d7f6e85646cc20a16b8cc0
+  checksum: 0af1993b0c8e0d11990f69169d2d2eb23840c2bb0e75efc0f25457a83679833f538e1bfad0a9749215315248f7dfff70d07500316e4d0858af7e205cee78c531
   languageName: node
   linkType: hard
 
